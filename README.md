@@ -1,3 +1,5 @@
+<img width="700" height="700" alt="icon" src="https://github.com/user-attachments/assets/25cfab2f-30aa-44fd-a2ab-e6564d11638e" />
+
 ## Где скачать сборку
 
 1. На главной странице репозитория откройте **Releases**. 
