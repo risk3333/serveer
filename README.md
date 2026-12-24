@@ -17,9 +17,9 @@
 
 Установите [Java 21 x64](https://adoptium.net/download?link=https%3A%2F%2Fgithub.com%2Fadoptium%2Ftemurin21-binaries%2Freleases%2Fdownload%2Fjdk-21.0.13.1%252B2%2FOpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.msi&vendor=Adoptium&checksum=24742e4539f122f0427e33b195c96c93a5369da1f5da95f642825ce3813ff815) и выберите способ установки по содержимому `client.zip`. Чтобы посмотреть, что внутри, дважды щёлкните по архиву.
 
-### Внутри есть `mmc-pack.json`
+### установите лаунчер
 
-1. Установите [PolyMC](https://github.com/PolyMC/PolyMC/releases) или [Prism Launcher](https://prismlauncher.org/download/) и войдите в аккаунт Minecraft.
+1. Установите [PolyMC]([https://github.com/PolyMC/PolyMC/releases](https://polymc.org/download/)) или [Prism Launcher](https://prismlauncher.org/download/) и войдите в аккаунт Minecraft.
 2. Нажмите **Добавить сборку → Импорт из ZIP** или **Импорт**.
 3. Выберите `sexUPs.zip` целиком. Распаковывать его не нужно.
 4. В настройках сборки выберите Java 21 x64 и запустите игру.
