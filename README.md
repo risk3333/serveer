@@ -13,7 +13,8 @@
 <img width="1292" height="486" alt="guide1" src="https://github.com/user-attachments/assets/7fbfd5bd-ef75-4a44-8acf-84aa3b51a3b4" />
 
 
-## Как установить
+## Как установить (ПЕРВАЯ УСТАНОВКА!!!!!!)
+после установки лаунчера просто качаете релиз
 
 Установите [Java 21 x64](https://adoptium.net/download?link=https%3A%2F%2Fgithub.com%2Fadoptium%2Ftemurin21-binaries%2Freleases%2Fdownload%2Fjdk-21.0.13.1%252B2%2FOpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.msi&vendor=Adoptium&checksum=24742e4539f122f0427e33b195c96c93a5369da1f5da95f642825ce3813ff815) и выберите способ установки по содержимому `client.zip`. Чтобы посмотреть, что внутри, дважды щёлкните по архиву.
 
