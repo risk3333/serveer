@@ -1,7 +1,3 @@
-<img width="512" height="512" alt="arrow" src="https://github.com/user-attachments/assets/9058a5fb-4558-4a7f-8371-f125a62406c2" />
-
-
-
 ## Где скачать сборку
 
 1. На главной странице репозитория откройте **Releases**. 
