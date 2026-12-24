@@ -9,6 +9,8 @@
 
 **Не скачивайте `Source code (zip)` или `Code → Download ZIP`** — там файлы сайта, а не сборка. Если `sexUPs.zip` ещё нет, дождитесь публикации клиента.
 
+<img width="1436" height="980" alt="guide" src="https://github.com/user-attachments/assets/f0d84ca8-9daf-4c32-b9c0-fbe5522409bb" />
+
 
 ## Как установить
 
